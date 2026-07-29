@@ -62,12 +62,12 @@ java -jar sistema-remuneraciones.jar
 ```
 sistema-remuneraciones-kotlin/
 ├── src/
-│   ├── Main.kt              # Punto de entrada y lógica del menú (SistemaRemuneraciones)
+│   ├── Main.kt              # Punto de entrada y lógica del menú 
 │   ├── Empleado.kt          # Modelo de datos: empleado
 │   ├── AFP.kt                # Modelo de datos: AFP
 │   ├── Direccion.kt          # Modelo de datos: dirección
 │   ├── LiquidacionSueldo.kt  # Modelo + lógica de cálculo de liquidación
-│   └── Repositorio.kt        # Almacenamiento en memoria (singleton)
+│   └── Repositorio.kt        # Almacenamiento en memoria 
 └── README.md
 ```
 
